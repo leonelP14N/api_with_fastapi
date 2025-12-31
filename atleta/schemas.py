@@ -1,5 +1,5 @@
 from pydantic import BaseModel, Field, PositiveFloat
-from typing_extensions import Annotated
+from typing import Annotated
 from workout_api.contrib.schemas import BaseSchema
 
 class Atleta(BaseSchema):
